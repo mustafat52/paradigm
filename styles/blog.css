@@ -1,0 +1,14 @@
+
+.blog{background:#f7f5f2;}
+.blog-head{text-align:center;margin-bottom:60px}
+.blog-head span{letter-spacing:4px;color:#B58B5A;font-size:13px}
+.blog-head h2{font-size:56px;font-family:serif;color:#2B1D17;margin-top:14px}
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.blog-card{background:#fff;border-radius:18px;overflow:hidden;text-decoration:none;color:#222;transition:.3s}
+.blog-card:hover{transform:translateY(-8px);box-shadow:0 20px 40px rgba(0,0,0,.08)}
+.blog-card img{width:100%;height:260px;object-fit:cover}
+.content{padding:24px}
+.content small{color:#B58B5A}
+.content h3{margin:14px 0;font-size:28px}
+.content p{font-weight:600}
+@media(max-width:900px){.blog-grid{grid-template-columns:1fr}.blog-head h2{font-size:40px}}

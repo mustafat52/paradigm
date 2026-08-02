@@ -1,0 +1,15 @@
+
+.about{display:grid;grid-template-columns:1.1fr 1fr;gap:80px;align-items:center;background:#fff;}
+.about-image img{width:100%;border-radius:18px;min-height:650px;object-fit:cover;}
+.tag{letter-spacing:4px;color:#B58B5A;font-size:13px;}
+.about h2{font-size:64px;margin:20px 0;color:#2B1D17;font-family:serif;}
+.about p{font-size:18px;line-height:1.9;color:#666;}
+.highlights{display:flex;gap:50px;margin:40px 0;}
+.highlights h3{font-size:44px;color:#2B1D17;}
+.about-btn{display:inline-block;padding:16px 28px;border:1px solid #B58B5A;border-radius:40px;text-decoration:none;color:#2B1D17;transition:.3s;}
+.about-btn:hover{background:#B58B5A;color:#fff;}
+@media(max-width:900px){
+.about{grid-template-columns:1fr;gap:40px;}
+.about h2{font-size:42px;}
+.about-image img{min-height:380px;}
+}

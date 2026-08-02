@@ -1,0 +1,23 @@
+
+.expertise{background:#f7f5f2;}
+.heading{text-align:center;margin-bottom:60px;}
+.heading span{letter-spacing:4px;color:#B58B5A;font-size:13px;}
+.heading h2{font-size:58px;margin-top:18px;font-family:serif;color:#2B1D17;}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:30px;}
+.card{
+background:#fff;padding:42px;border-radius:20px;
+transition:.35s;border:1px solid #ece7df;
+}
+.card:hover{
+transform:translateY(-8px);
+background:#2B1D17;
+color:#fff;
+}
+.num{font-size:18px;color:#B58B5A;margin-bottom:18px;}
+.card h3{font-size:34px;margin-bottom:18px;}
+.card p{line-height:1.8;opacity:.85;margin-bottom:24px;}
+.card a{text-decoration:none;color:#B58B5A;font-weight:600;}
+@media(max-width:900px){
+.cards{grid-template-columns:1fr;}
+.heading h2{font-size:40px;}
+}
